@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoCatalog", "AutoCatalog\AutoCatalog.csproj", "{B43C0C5F-8D1B-4B29-9773-20B13E2BEC19}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B43C0C5F-8D1B-4B29-9773-20B13E2BEC19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B43C0C5F-8D1B-4B29-9773-20B13E2BEC19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B43C0C5F-8D1B-4B29-9773-20B13E2BEC19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B43C0C5F-8D1B-4B29-9773-20B13E2BEC19}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
